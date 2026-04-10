@@ -1,0 +1,27 @@
+# MPV binaries (too large for git)
+mpv.exe
+mpv.com
+mpv.dll
+ffmpeg.exe
+yt-dlp.exe
+
+# Archives
+*.7z
+*.zip
+*.tar.gz
+
+# madVR binaries
+madVR/*.ax
+madVR/*.dll
+madVR/*.exe
+
+# Logs
+*.log
+madVR*.txt
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Temp
+*.tmp
